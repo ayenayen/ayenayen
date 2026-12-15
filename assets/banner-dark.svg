@@ -1,65 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Ayen — Modern Technical Editorial Banner (Dark)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Ayen — Developer Terminal &amp; Neural Architecture Banner (Dark)">
   <defs>
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#6366F1" />
       <stop offset="100%" stop-color="#22D3EE" />
     </linearGradient>
-    <radialGradient id="glow-indigo" cx="85%" cy="20%" r="45%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22" />
+    <linearGradient id="accent-vert" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <radialGradient id="bg-glow-1" cx="18%" cy="15%" r="48%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.18" />
       <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="glow-cyan" cx="72%" cy="85%" r="38%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.14" />
+    <radialGradient id="bg-glow-2" cx="85%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.15" />
       <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
     </radialGradient>
-    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" />
+    <pattern id="dot-grid-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B" />
     </pattern>
   </defs>
 
-  <!-- Base Canvas -->
-  <rect width="1200" height="280" rx="16" fill="#0B1120" />
-  <rect width="1200" height="280" rx="16" fill="url(#grid-dark)" opacity="0.65" />
-  <rect width="1200" height="280" rx="16" fill="url(#glow-indigo)" />
-  <rect width="1200" height="280" rx="16" fill="url(#glow-cyan)" />
-  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="15.25" fill="none" stroke="#1E293B" stroke-width="1.5" />
+  <!-- Outer Frame -->
+  <rect width="1200" height="320" rx="16" fill="#0B1120" />
+  <rect width="1200" height="320" rx="16" fill="url(#dot-grid-dark)" />
+  <rect width="1200" height="320" rx="16" fill="url(#bg-glow-1)" />
+  <rect width="1200" height="320" rx="16" fill="url(#bg-glow-2)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.25" fill="none" stroke="#1E293B" stroke-width="1.5" />
 
-  <!-- Top Editorial Rule -->
-  <rect x="64" y="48" width="48" height="3" rx="1.5" fill="url(#accent-line)" />
-  <text x="124" y="54" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="2.2">BANDUNG · ID // AI &amp; DATA SYSTEMS</text>
+  <!-- Top IDE Status Strip -->
+  <path d="M 16 1 H 1184 A 15 15 0 0 1 1199 16 V 38 H 1 V 16 A 15 15 0 0 1 16 1 Z" fill="#111827" />
+  <line x1="1" y1="38" x2="1199" y2="38" stroke="#1E293B" stroke-width="1" />
+  <circle cx="26" cy="20" r="5" fill="#EF4444" opacity="0.85" />
+  <circle cx="44" cy="20" r="5" fill="#F59E0B" opacity="0.85" />
+  <circle cx="62" cy="20" r="5" fill="#22C55E" opacity="0.85" />
+  <text x="90" y="24" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">ayen@bandung:~/workspace/ayenayen</text>
+  <rect x="1018" y="10" width="66" height="18" rx="4" fill="#1E293B" />
+  <text x="1031" y="23" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">main</text>
+  <rect x="1092" y="10" width="88" height="18" rx="4" fill="#1E293B" />
+  <text x="1104" y="23" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">UTF-8 · PY</text>
 
-  <!-- Main Wordmark -->
-  <text x="64" y="138" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.4">Ayen</text>
-
-  <!-- Subtitle -->
-  <text x="64" y="180" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Computer Vision · NLP &amp; Speech · Data Engineering · AI Web Apps</text>
-
-  <!-- Minimal Metadata Chips -->
-  <g transform="translate(64, 206)">
-    <rect x="0" y="0" width="116" height="28" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1" />
-    <circle cx="16" cy="14" r="3.5" fill="#6366F1" />
-    <text x="28" y="18.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">PyTorch</text>
-
-    <rect x="128" y="0" width="150" height="28" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1" />
-    <circle cx="144" cy="14" r="3.5" fill="#22D3EE" />
-    <text x="156" y="18.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Kimball DWH</text>
-
-    <rect x="290" y="0" width="142" height="28" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1" />
-    <circle cx="306" cy="14" r="3.5" fill="#6366F1" />
-    <text x="318" y="18.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Next.js / TS</text>
+  <!-- Subtle Neural / Data Graph Lines in Center Background -->
+  <g stroke="#1E293B" stroke-width="1.2" opacity="0.85">
+    <line x1="560" y1="95" x2="625" y2="140" />
+    <line x1="560" y1="165" x2="625" y2="140" />
+    <line x1="560" y1="235" x2="625" y2="195" />
+    <line x1="560" y1="165" x2="625" y2="195" />
+    <line x1="625" y1="140" x2="675" y2="165" />
+    <line x1="625" y1="195" x2="675" y2="165" />
+  </g>
+  <g>
+    <circle cx="560" cy="95" r="3.5" fill="#6366F1" opacity="0.7" />
+    <circle cx="560" cy="165" r="3.5" fill="#22D3EE" opacity="0.7" />
+    <circle cx="560" cy="235" r="3.5" fill="#6366F1" opacity="0.7" />
+    <circle cx="625" cy="140" r="4" fill="#22D3EE" opacity="0.85" />
+    <circle cx="625" cy="195" r="4" fill="#6366F1" opacity="0.85" />
   </g>
 
-  <!-- Right Editorial Geometric Motif -->
-  <g transform="translate(910, 56)" opacity="0.9">
-    <rect x="0" y="0" width="226" height="168" rx="12" fill="#1E293B" fill-opacity="0.55" stroke="#334155" stroke-width="1" />
-    <line x1="20" y1="36" x2="206" y2="36" stroke="#334155" stroke-width="1" />
-    <circle cx="24" cy="18" r="3.5" fill="#6366F1" />
-    <circle cx="38" cy="18" r="3.5" fill="#22D3EE" />
-    <text x="54" y="22" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">@ayenayen</text>
-    <text x="20" y="68" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">focus:</text>
-    <text x="20" y="90" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">  vision &amp; neural nets</text>
-    <text x="20" y="112" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">  data pipelines</text>
-    <text x="20" y="134" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">  real-world impact</text>
-    <rect x="20" y="148" width="84" height="3" rx="1.5" fill="url(#accent-line)" />
+  <!-- Left Pane: CLI Identity -->
+  <rect x="48" y="72" width="4" height="186" rx="2" fill="url(#accent-vert)" />
+  <text x="72" y="90" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">$ whoami --verbose</text>
+
+  <text x="72" y="156" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-1.8">Ayen</text>
+  <text x="234" y="154" fill="#6366F1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="600">@ayenayen</text>
+
+  <text x="72" y="194" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15">AI / ML Engineer · Data Engineering · Full-Stack Builder</text>
+  <text x="72" y="218" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Computer Vision · NLP &amp; Speech · Kimball DWH · pathfind.id</text>
+
+  <!-- Bottom CLI Status Chips -->
+  <g transform="translate(72, 238)">
+    <rect x="0" y="0" width="110" height="26" rx="5" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <circle cx="15" cy="13" r="3.5" fill="#22C55E" />
+    <text x="26" y="17" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">shipping</text>
+
+    <rect x="120" y="0" width="116" height="26" rx="5" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <circle cx="135" cy="13" r="3.5" fill="#6366F1" />
+    <text x="146" y="17" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">pytorch</text>
+
+    <rect x="246" y="0" width="130" height="26" rx="5" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <circle cx="261" cy="13" r="3.5" fill="#22D3EE" />
+    <text x="272" y="17" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">bandung-id</text>
+  </g>
+
+  <!-- Right Pane: Mini Code Editor Window -->
+  <g transform="translate(675, 62)">
+    <rect x="0" y="0" width="480" height="222" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.2" />
+    <!-- Editor Tab Bar -->
+    <path d="M 10 0 H 470 A 10 10 0 0 1 480 10 V 32 H 0 V 10 A 10 10 0 0 1 10 0 Z" fill="#1E293B" />
+    <rect x="12" y="5" width="124" height="27" rx="6" fill="#0F172A" />
+    <circle cx="26" cy="18" r="3.5" fill="#22D3EE" />
+    <text x="36" y="22" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">profile.py</text>
+    <text x="154" y="22" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">dwh_etl.sql</text>
+    <text x="252" y="22" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">next.config.ts</text>
+
+    <!-- Line Numbers -->
+    <g fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="end">
+      <text x="30" y="58">01</text>
+      <text x="30" y="80">02</text>
+      <text x="30" y="102">03</text>
+      <text x="30" y="124">04</text>
+      <text x="30" y="146">05</text>
+      <text x="30" y="168">06</text>
+      <text x="30" y="190">07</text>
+      <text x="30" y="210">08</text>
+    </g>
+
+    <!-- Syntax-Highlighted Python Code -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+      <text x="44" y="58"><tspan fill="#818CF8">class</tspan> <tspan fill="#22D3EE">Ayen</tspan><tspan fill="#94A3B8">:</tspan></text>
+      <text x="44" y="80"><tspan fill="#94A3B8">  </tspan><tspan fill="#E2E8F0">domains</tspan> <tspan fill="#94A3B8">= [</tspan><tspan fill="#34D399">"CV"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#34D399">"NLP"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#34D399">"DWH"</tspan><tspan fill="#94A3B8">]</tspan></text>
+      <text x="44" y="102"><tspan fill="#94A3B8">  </tspan><tspan fill="#E2E8F0">models</tspan>  <tspan fill="#94A3B8">= [</tspan><tspan fill="#34D399">"PyTorch"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#34D399">"YOLOv4"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#34D399">"HF"</tspan><tspan fill="#94A3B8">]</tspan></text>
+      <text x="44" y="124"><tspan fill="#94A3B8">  </tspan><tspan fill="#E2E8F0">data</tspan>    <tspan fill="#94A3B8">= [</tspan><tspan fill="#34D399">"Kimball"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#34D399">"MySQL"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#34D399">"BI"</tspan><tspan fill="#94A3B8">]</tspan></text>
+      <text x="44" y="146"><tspan fill="#94A3B8">  </tspan><tspan fill="#E2E8F0">web</tspan>     <tspan fill="#94A3B8">= [</tspan><tspan fill="#34D399">"Next.js"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#34D399">"TS"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#34D399">"Streamlit"</tspan><tspan fill="#94A3B8">]</tspan></text>
+      <text x="44" y="168"><tspan fill="#94A3B8">  </tspan><tspan fill="#E2E8F0">product</tspan> <tspan fill="#94A3B8">= </tspan><tspan fill="#FBBF24">"https://pathfind.id"</tspan></text>
+      <text x="44" y="190"><tspan fill="#64748B">  # turning models into real-world impact</tspan></text>
+      <text x="44" y="210"><tspan fill="#818CF8">  def</tspan> <tspan fill="#22D3EE">status</tspan><tspan fill="#94A3B8">(self) -&gt; </tspan><tspan fill="#818CF8">str</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#818CF8">return</tspan> <tspan fill="#34D399">"building"</tspan></text>
+    </g>
   </g>
 </svg>
